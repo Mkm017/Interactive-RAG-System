@@ -100,8 +100,9 @@ rag-platform/
 │
 ├── data/
 │   ├── qdrant_storage/
+│   ├── sample/
 │   └── uploads/
-│
+│ 
 ├── frontend/
 │   ├── src/
 │   ├── Dockerfile
@@ -151,22 +152,8 @@ GEMINI_API_KEY=your_gemini_api_key
 Build and start the complete application stack in the background (detached mode).
 
 ```bash
-docker-compose up -d --build
+docker-compose up --build
 ```
-
-This launches the following services silently:
-
-- FastAPI Backend
-- React Frontend
-- Qdrant Database
-- Nginx Reverse Proxy
-
-To monitor the logs in real time if needed, you can run:
-
-```bash
-docker-compose logs -f
-```
-
 ---
 
 ## Accessing the Application
@@ -303,7 +290,7 @@ From the web interface you can:
 
 The CLI provides full access without using the browser.
 
-### Interactive Chat
+### Interactive Chat (Recommended)
 
 ```bash
 python -m app.cli.commands chat
@@ -319,7 +306,7 @@ Features:
 
 ---
 
-### Ingest a Document
+### Manual Ingest a Document
 
 ```bash
 python -m app.cli.commands ingest path/to/document.pdf
@@ -335,7 +322,7 @@ Automatically:
 
 ---
 
-### Query the Knowledge Base
+### Manual Query the Knowledge Base
 
 ```bash
 python -m app.cli.commands query "What is the hybrid retrieval threshold?"
