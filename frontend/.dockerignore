@@ -1,0 +1,19 @@
+# Dependencies and build targets
+node_modules/
+dist/
+build/
+.eslintcache
+.vite
+
+# Environment settings
+.env
+.env.local
+.env.*
+
+# Miscellaneous
+.git
+.gitignore
+.dockerignore
+.vscode
+.idea
+.DS_Store

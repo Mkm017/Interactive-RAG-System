@@ -1,0 +1,30 @@
+# Secrets and Environments
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Data Directories (mounted at runtime, do not bake into image)
+data/
+
+# Frontend Sources (built separately)
+frontend/
+
+# Documents & Tests
+docs/
+tests/
+scripts/
+README.md
+LICENSE
+
+# Cache and Configs
+__pycache__/
+*.py[cod]
+*$py.class
+.git/
+.gitignore
+.python-version
+.pytest_cache/
+.vscode/
+.idea/

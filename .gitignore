@@ -1,0 +1,43 @@
+# Environments and Secrets
+.env
+.env.local
+.env.*.local
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache & Compilation
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local VectorDB Storage & Document Uploads
+data/qdrant_storage/
+data/uploads/
+data/processed/
+data/vectordb/
+data/cache/
+
+# Node (Frontend Dependency and Build directories)
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
+frontend/.vite
+
+# User Documentation 
+docs/
+
+# IDE and OS settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db

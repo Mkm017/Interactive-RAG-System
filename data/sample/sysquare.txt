@@ -1,0 +1,115 @@
+================================================================================
+                           SYSQUARE COMPANY HANDBOOK
+                          Official Corporate Document
+================================================================================
+
+1. EXECUTIVE SUMMARY & COMPANY PROFILE
+--------------------------------------------------------------------------------
+Founded in 2012, Sysquare is an elite, global IT solutions and custom software 
+development company. Driven by the core philosophy of "Simplifying Tech For You,"
+the organization delivers scalable, high-performance digital architectures for 
+enterprises, startups, and mid-sized businesses globally. 
+
+1.1 Core Mission & Pillars
+* DEXTERITY: Go the extra mile; the path to high quality is never crowded.
+* INNOVATION: See what everyone sees, but execute what none have done before.
+* EXCELLENCE: Commit to doing the absolute best instead of just being the best.
+
+1.2 Operational Approach
+Sysquare utilizes an Agile Scrum framework to sustain high adaptability. The 
+engineering culture heavily prioritizes experimentation, creativity, and robust 
+ethical data guidelines to guarantee privacy, security, and absolute fairness.
+
+
+2. GLOBAL REVENUE STATIONS & OFFICE LOCATIONS
+--------------------------------------------------------------------------------
+Sysquare serves an international client roster spanning India, the United States, 
+the United Kingdom, Europe, Singapore, Japan, and Australia.
+
+2.1 Corporate Headquarters (India)
+    Address:   H18-21, First Floor, Blessings Plaza, 
+               Subash Nagar Shopping Centre, 
+               Jaipur, Rajasthan - 302016
+    Contact:   +91 88246 93997 / +91 98285 33874
+
+2.2 Tokyo Division (Japan)
+    Address:   4 Chome-10-7 Taito, 
+               Taito City, Tokyo - 110-0016
+    Contact:   +81 90-8100-8906
+
+2.3 Victoria Hub (Australia)
+    Address:   129 Elmhurst Rd, 
+               Truganina, Victoria - 3029
+
+2.4 Wyoming Base (United States)
+    Address:   5830 E 2nd St, Ste 7000 #6203, 
+               Casper, Wyoming - 82609
+
+
+3. FULL SERVICE PORTFOLIO & TECH STACK
+--------------------------------------------------------------------------------
+Sysquare deploys highly tailored enterprise applications engineered to drive long-
+term operational innovation.
+
+3.1 Primary Technical Capabilities
+* Mobile Architecture: Native iOS, Native Android, Cross-Platform Hybrid Apps.
+* Web Engineering: Enterprise Frontend & Backend (Angular, Node.js, Java, PHP).
+* Data Systems: NoSQL & Large Scale Databases (MongoDB, Hadoop ecosystem).
+* ERP/CRM: Custom integrations, business logic tuning, data pipeline alignment.
+* Quality Assurance: Automated pipeline checks, system stress testing, manual QA.
+
+3.2 Key Industry Verticals
+* Consumer Services & Retail Infrastructure
+* Business, FinTech, & Financial Management Frameworks
+* Modern Transportation, Telematics, & Logistics Networks
+* Digital Gaming Platforms & Immersive Entertainment 
+* E-Learning Systems & Advanced Educational Portals
+
+
+4. CODE OF CONDUCT & WORKPLACE EXPECTATIONS
+--------------------------------------------------------------------------------
+All workforce participants must actively practice maximum accountability, structural 
+transparency, and extreme professionalism.
+
+4.1 Professional Integrity & Non-Disclosure
+Employees handle sensitive proprietary infrastructure daily. No worker may share, 
+replicate, or externalize any piece of corporate software, client data, codebase, 
+or specialized strategy without written authorization from executive stakeholders.
+
+4.2 Inclusivity & Respect
+Sysquare maintains a zero-tolerance baseline against harassment or discrimination 
+of any classification. Teams are expected to treat coworkers, remote engineers, 
+and external stakeholders with strict professional dignity.
+
+4.3 Agile Accountability
+* Attendance at daily engineering standups is strictly mandatory.
+* Jira dashboards and Git environments must be updated before close of business.
+* Critical delivery roadblocks must be voiced early to project managers.
+
+
+5. HUMAN RESOURCES, BENEFITS & CAREER LADDERS
+--------------------------------------------------------------------------------
+Sysquare values continuous learning and targets multi-faceted professional development.
+
+5.1 Working Environment
+* Standard Schedule: 5 Days a week (Monday to Friday).
+* Operational Hours: Tailored by regional office requirements to ensure overlap.
+* Model Structure: Hybrid flex options available depending on team performance.
+
+5.2 Development Framework
+* Technical Certifications: Supported training pathways for modern tech stacks.
+* Merit-Based Reviews: Bi-annual technical reviews mapped directly to codebase 
+  contributions, deployment reliability, and team leadership.
+* Internal Mobility: Lateral team shifts are highly encouraged to develop multi-
+  disciplinary engineering veterans.
+
+
+6. COMPANY DIRECTORY & CHANNELS
+--------------------------------------------------------------------------------
+* Corporate Web Platform: https://sysquare.com/
+* Corporate Career Desk:  https://www.sysquare.com/career.php
+* LinkedIn Platform:     https://www.linkedin.com/company/sysquare
+
+================================================================================
+                       END OF SYSQUARE COMPANY HANDBOOK
+================================================================================
