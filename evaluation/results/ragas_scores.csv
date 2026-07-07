@@ -1,0 +1,5 @@
+id,category,difficulty,faithfulness,answer_relevancy,context_precision,context_recall
+eval_001,direct_fact,easy,1.0,0.8926368598985818,,
+eval_009,explanation,medium,1.0,0.9063472653295968,,
+eval_017,comparison,hard,1.0,0.8937447380288474,,
+eval_023,summarization,hard,1.0,0.9001690258064121,,
